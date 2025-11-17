@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Ass_2</string>
+
+    <string-array name="listOption">
+        <item>English</item>
+        <item>Urdu</item>
+        <item>Others</item>
+    </string-array>
+
+    <string-array name="listValues">
+        <item>English Language</item>
+        <item>Urdu Language</item>
+        <item>Others Language</item>
+    </string-array>
+
+</resources>

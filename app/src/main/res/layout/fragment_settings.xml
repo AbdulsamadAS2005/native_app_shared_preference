@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F8FAFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Enhanced Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User Settings"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"
+            android:textColor="#2D3748"
+            android:background="#4F46E5"
+            android:paddingVertical="20dp"
+            android:paddingHorizontal="16dp"
+            android:elevation="8dp"
+            android:letterSpacing="0.03" />
+
+        <!-- Username Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:outlineSpotShadowColor="#4F46E5">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextUsername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="👤 Username"
+                android:inputType="text"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="#F8FAFF" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:outlineSpotShadowColor="#4F46E5">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="📧 Email"
+                android:inputType="textEmailAddress"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="#F8FAFF" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Theme Preference Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎨 Theme Preference"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:textColor="#2D3748"
+            android:padding="12dp"
+            android:background="#E0E7FF"
+            android:elevation="2dp" />
+
+        <!-- Theme Radio Group -->
+        <RadioGroup
+            android:id="@+id/radioGroupTheme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="20dp"
+            android:elevation="6dp"
+            android:outlineSpotShadowColor="#4F46E5">
+
+            <RadioButton
+                android:id="@+id/radioLight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="☀️ Light Theme"
+                android:checked="true"
+                android:textSize="16sp"
+                android:paddingVertical="12dp"
+                android:textColor="#2D3748"
+                android:buttonTint="#4F46E5" />
+
+            <RadioButton
+                android:id="@+id/radioDark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌙 Dark Theme"
+                android:textSize="16sp"
+                android:paddingVertical="12dp"
+                android:textColor="#2D3748"
+                android:buttonTint="#4F46E5" />
+
+        </RadioGroup>
+
+        <!-- Notifications Checkbox -->
+        <CheckBox
+            android:id="@+id/checkBoxNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔔 Enable Notifications"
+            android:checked="true"
+            android:layout_marginBottom="32dp"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="@android:color/white"
+            android:textColor="#2D3748"
+            android:buttonTint="#4F46E5"
+            android:elevation="6dp"
+            android:outlineSpotShadowColor="#4F46E5" />
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/buttonSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💾 Save Preferences"
+            android:textAllCaps="false"
+            android:backgroundTint="#10B981"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingVertical="16dp"
+            android:elevation="8dp"
+            android:letterSpacing="0.02" />
+
+        <!-- Reset Button -->
+        <Button
+            android:id="@+id/buttonReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Reset Preferences"
+            android:textAllCaps="false"
+            android:backgroundTint="#EF4444"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingVertical="16dp"
+            android:elevation="8dp"
+            android:letterSpacing="0.02" />
+
+    </LinearLayout>
+</ScrollView>
